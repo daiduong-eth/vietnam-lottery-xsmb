@@ -127,7 +127,7 @@ Hàng = chữ số hàng chục, cột = đơn vị. Số bên trái là đếm;
 
 ---
 
-_Updated **2026-11-30 02:29 +07** — auto by [GitHub Action](.github/workflows/daily-update.yml)._  
+_Updated **2026-12-01 07:16 +07** — auto by [GitHub Action](.github/workflows/daily-update.yml)._  
 _Dataset: [`data/xsmb.csv`](data/xsmb.csv) · 7,903 kỳ · 2005-01-01 → 2026-11-29._  
 _Code, install, schema: see [`docs/USAGE.md`](docs/USAGE.md). License: [MIT](LICENSE)._  
 _Source data crawled from [Minh Ngọc](https://www.minhngoc.net.vn/ket-qua-xo-so/mien-bac.html)._
