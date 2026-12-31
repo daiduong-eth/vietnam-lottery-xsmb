@@ -1,21 +1,21 @@
 # Xổ Số Miền Bắc — Dashboard
 
-![daily-update](https://github.com/daiduong-eth/vietnam-lottery-xsmb/actions/workflows/daily-update.yml/badge.svg) ![draws](https://img.shields.io/static/v1?label=draws&message=7%2C934&color=blue) ![range](https://img.shields.io/static/v1?label=range&message=2005-01-01+%E2%86%92+2026-12-30&color=green) ![views](https://hits.sh/github.com/daiduong-eth/vietnam-lottery-xsmb.svg?label=views&color=orange) ![license](https://img.shields.io/static/v1?label=license&message=MIT&color=yellow)
+![daily-update](https://github.com/daiduong-eth/vietnam-lottery-xsmb/actions/workflows/daily-update.yml/badge.svg) ![draws](https://img.shields.io/static/v1?label=draws&message=7%2C935&color=blue) ![range](https://img.shields.io/static/v1?label=range&message=2005-01-01+%E2%86%92+2026-12-31&color=green) ![views](https://hits.sh/github.com/daiduong-eth/vietnam-lottery-xsmb.svg?label=views&color=orange) ![license](https://img.shields.io/static/v1?label=license&message=MIT&color=yellow)
 
-**Kết quả mới nhất:** Thứ 4, 30/12/2026 — Đặc biệt **`50607`** (2 số cuối: `07`)
+**Kết quả mới nhất:** Thứ 5, 31/12/2026 — Đặc biệt **`65294`** (2 số cuối: `94`)
 
-## 🎯 Kết quả mới nhất — 30/12/2026
+## 🎯 Kết quả mới nhất — 31/12/2026
 
 | Giải | Số |
 |---|---|
-| Đặc biệt | `50607` |
-| Giải nhất | `00450` |
-| Giải nhì | `50039` `00051` |
-| Giải ba | `90393` `93244` `87260` `70560` `94983` `97310` |
-| Giải tư | `4201` `6134` `2697` `3463` |
-| Giải năm | `1494` `4607` `6845` `6788` `9346` `5104` |
-| Giải sáu | `450` `902` `064` |
-| Giải bảy | `83` `72` `06` `25` |
+| Đặc biệt | `65294` |
+| Giải nhất | `85380` |
+| Giải nhì | `02763` `39457` |
+| Giải ba | `26409` `47126` `01256` `50427` `32218` `58230` |
+| Giải tư | `2331` `2701` `2044` `4663` |
+| Giải năm | `5221` `1579` `2721` `0496` `2011` `8830` |
+| Giải sáu | `239` `158` `849` |
+| Giải bảy | `90` `03` `72` `27` |
 
 ## 📅 10 kỳ gần nhất
 
@@ -23,6 +23,7 @@ C = Chẵn, L (cột C/L) = Lẻ; L (cột L/B) = Lớn (≥5), B = Bé (<5).
 
 | Ngày | Đặc biệt | 2 số cuối | Tổng | Chục C/L | ĐV C/L | Chục L/B | ĐV L/B |
 |---|---|---|---|---|---|---|---|
+| 31/12/2026 (Thứ 5) | `65294` | **94** | 13 | L | C | L | B |
 | 30/12/2026 (Thứ 4) | `50607` | **07** | 7 | C | L | B | L |
 | 29/12/2026 (Thứ 3) | `83154` | **54** | 9 | L | C | L | B |
 | 28/12/2026 (Thứ 2) | `37376` | **76** | 13 | L | C | L | L |
@@ -32,7 +33,6 @@ C = Chẵn, L (cột C/L) = Lẻ; L (cột L/B) = Lớn (≥5), B = Bé (<5).
 | 24/12/2026 (Thứ 5) | `45156` | **56** | 11 | L | C | L | L |
 | 23/12/2026 (Thứ 4) | `85622` | **22** | 4 | C | C | B | B |
 | 22/12/2026 (Thứ 3) | `47422` | **22** | 4 | C | C | B | B |
-| 21/12/2026 (Thứ 2) | `13735` | **35** | 8 | L | L | B | L |
 
 ## 🔥 Top số 2 cuối ĐB — nóng / lạnh
 
@@ -43,22 +43,22 @@ Số nóng: ra nhiều nhất trong cửa sổ; số lạnh: ra ít nhất. Form
 | 30 ngày | 30 | `16`(2) `22`(2) `37`(2) `68`(2) `03`(1) | `00`(0) `01`(0) `02`(0) `05`(0) `06`(0) |
 | 90 ngày | 90 | `54`(4) `51`(3) `02`(2) `03`(2) `04`(2) | `00`(0) `05`(0) `06`(0) `10`(0) `13`(0) |
 | 365 ngày | 361 | `54`(11) `51`(10) `22`(8) `37`(8) `38`(8) | `31`(0) `58`(0) `98`(0) `07`(1) `10`(1) |
-| Toàn lịch sử | 7,934 | `36`(106) `70`(101) `39`(100) `65`(99) `32`(96) | `28`(58) `40`(58) `31`(62) `20`(63) `69`(65) |
+| Toàn lịch sử | 7,935 | `36`(106) `70`(101) `39`(100) `65`(99) `32`(96) | `28`(58) `40`(58) `31`(62) `20`(63) `69`(65) |
 
 ## 😴 Lô gan — top 10 lâu chưa về (theo 2 số cuối ĐB)
 
 | # | Số | Lần cuối về (ĐB) | Số ngày gan |
 |---|---|---|---|
-| 1 | **98** | 17/02/2025 | 681 |
-| 2 | **58** | 23/05/2025 | 586 |
-| 3 | **31** | 10/09/2025 | 476 |
-| 4 | **27** | 13/01/2026 | 351 |
-| 5 | **62** | 24/01/2026 | 340 |
-| 6 | **74** | 26/01/2026 | 338 |
-| 7 | **30** | 14/02/2026 | 319 |
-| 8 | **24** | 20/03/2026 | 285 |
-| 9 | **82** | 07/04/2026 | 267 |
-| 10 | **48** | 22/04/2026 | 252 |
+| 1 | **98** | 17/02/2025 | 682 |
+| 2 | **58** | 23/05/2025 | 587 |
+| 3 | **31** | 10/09/2025 | 477 |
+| 4 | **27** | 13/01/2026 | 352 |
+| 5 | **62** | 24/01/2026 | 341 |
+| 6 | **74** | 26/01/2026 | 339 |
+| 7 | **30** | 14/02/2026 | 320 |
+| 8 | **24** | 20/03/2026 | 286 |
+| 9 | **82** | 07/04/2026 | 268 |
+| 10 | **48** | 22/04/2026 | 253 |
 
 ## 🔁 Streak chẵn/lẻ + lớn/bé liên tiếp
 
@@ -66,16 +66,16 @@ Tính trên 2 số cuối Đặc biệt qua toàn bộ lịch sử. **Lớn** = 
 
 | Loại | Streak hiện tại | Dài nhất | Khoảng dài nhất |
 |---|---|---|---|
-| Đơn vị **chẵn** liên tiếp | — | **13** | 07/11/2019 → 19/11/2019 |
-| Đơn vị **lẻ** liên tiếp | 1 | **10** | 28/07/2013 → 06/08/2013 |
-| Hàng chục **chẵn** liên tiếp | 1 | **14** | 08/08/2024 → 21/08/2024 |
-| Hàng chục **lẻ** liên tiếp | — | **12** | 31/01/2007 → 11/02/2007 |
-| Đơn vị **lớn** (≥5) liên tiếp | 1 | **15** | 15/09/2024 → 29/09/2024 |
-| Đơn vị **bé** (<5) liên tiếp | — | **11** | 08/01/2023 → 18/01/2023 |
-| Hàng chục **lớn** (≥5) liên tiếp | — | **13** | 12/02/2022 → 24/02/2022 |
-| Hàng chục **bé** (<5) liên tiếp | 1 | **16** | 02/10/2018 → 17/10/2018 |
+| Đơn vị **chẵn** liên tiếp | 1 | **13** | 07/11/2019 → 19/11/2019 |
+| Đơn vị **lẻ** liên tiếp | — | **10** | 28/07/2013 → 06/08/2013 |
+| Hàng chục **chẵn** liên tiếp | — | **14** | 08/08/2024 → 21/08/2024 |
+| Hàng chục **lẻ** liên tiếp | 1 | **12** | 31/01/2007 → 11/02/2007 |
+| Đơn vị **lớn** (≥5) liên tiếp | — | **15** | 15/09/2024 → 29/09/2024 |
+| Đơn vị **bé** (<5) liên tiếp | 1 | **11** | 08/01/2023 → 18/01/2023 |
+| Hàng chục **lớn** (≥5) liên tiếp | 1 | **13** | 12/02/2022 → 24/02/2022 |
+| Hàng chục **bé** (<5) liên tiếp | — | **16** | 02/10/2018 → 17/10/2018 |
 | Tổng (đv+chục) **chẵn** | — | **18** | 08/07/2023 → 25/07/2023 |
-| Tổng (đv+chục) **lẻ** | 3 | **12** | 21/06/2017 → 02/07/2017 |
+| Tổng (đv+chục) **lẻ** | 4 | **12** | 21/06/2017 → 02/07/2017 |
 | Số **kép** (đv = chục, VD 22, 88) | — | **3** | 18/02/2006 → 20/02/2006 |
 
 ## 🔀 Streak so le liên tiếp
@@ -84,11 +84,11 @@ Tính trên 2 số cuối Đặc biệt qua toàn bộ lịch sử. **Lớn** = 
 
 | Loại | So le hiện tại | Dài nhất | Khoảng dài nhất |
 |---|---|---|---|
-| Đơn vị **chẵn ↔ lẻ** | 2 | **11** | 13/05/2007 → 23/05/2007 |
-| Hàng chục **chẵn ↔ lẻ** | 2 | **13** | 17/08/2007 → 29/08/2007 |
+| Đơn vị **chẵn ↔ lẻ** | 3 | **11** | 13/05/2007 → 23/05/2007 |
+| Hàng chục **chẵn ↔ lẻ** | 3 | **13** | 17/08/2007 → 29/08/2007 |
 | Tổng (đv+chục) **chẵn ↔ lẻ** | — | **12** | 16/10/2020 → 27/10/2020 |
-| Đơn vị **lớn ↔ bé** | 3 | **13** | 03/11/2022 → 15/11/2022 |
-| Hàng chục **lớn ↔ bé** | 2 | **13** | 27/11/2022 → 09/12/2022 |
+| Đơn vị **lớn ↔ bé** | 4 | **13** | 03/11/2022 → 15/11/2022 |
+| Hàng chục **lớn ↔ bé** | 3 | **13** | 27/11/2022 → 09/12/2022 |
 
 ## 🗺 Heatmap 100 số (00–99) — toàn lịch sử
 
@@ -105,7 +105,7 @@ Hàng = chữ số hàng chục, cột = đơn vị. Số bên trái là đếm;
   6     94▓   73░   82▒   77▒   82▒   99▓   90▓   80▒   88▓   65░
   7    101█   84▒   65░   72░   66░   74░   79▒   82▒   79▒   77▒
   8     75░   81▒   89▓   80▒   71░   80▒   77▒   70░   82▒   81▒
-  9     72░   92▓   78▒   75░   79▒   72░   87▒   84▒   80▒   74░
+  9     72░   92▓   78▒   75░   80▒   72░   87▒   84▒   80▒   74░
 ```
 
 ## 📈 Tổng kết theo năm (12 năm gần nhất)
@@ -123,11 +123,11 @@ Hàng = chữ số hàng chục, cột = đơn vị. Số bên trái là đếm;
 | 2023 | 361 | 97/100 | `57` (9 lần) |
 | 2024 | 362 | 96/100 | `09` (8 lần) |
 | 2025 | 361 | 99/100 | `92` (10 lần) |
-| 2026 | 360 | 97/100 | `54` (11 lần) |
+| 2026 | 361 | 97/100 | `54` (11 lần) |
 
 ---
 
-_Updated **2026-12-31 01:39 +07** — auto by [GitHub Action](.github/workflows/daily-update.yml)._  
-_Dataset: [`data/xsmb.csv`](data/xsmb.csv) · 7,934 kỳ · 2005-01-01 → 2026-12-30._  
+_Updated **2027-01-01 01:56 +07** — auto by [GitHub Action](.github/workflows/daily-update.yml)._  
+_Dataset: [`data/xsmb.csv`](data/xsmb.csv) · 7,935 kỳ · 2005-01-01 → 2026-12-31._  
 _Code, install, schema: see [`docs/USAGE.md`](docs/USAGE.md). License: [MIT](LICENSE)._  
 _Source data crawled from [Minh Ngọc](https://www.minhngoc.net.vn/ket-qua-xo-so/mien-bac.html)._
